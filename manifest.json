@@ -1,0 +1,12 @@
+{
+  "name": "SAATHI GRID",
+  "short_name": "SAATHI",
+  "description": "Community safety and disaster preparedness",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f8fb",
+  "theme_color": "#102a43",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

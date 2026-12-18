@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#102a43" />
+  <meta name="description" content="SAATHI GRID community safety and disaster preparedness PWA for Rohini, Delhi 110085 demo data" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>SAATHI GRID — Rohini 110085 Demo</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Primary navigation">
+      <button class="brand" data-view="home" aria-label="SAATHI GRID home">
+        <span class="brand-mark"><span>SG</span></span>
+        <span><strong>SAATHI</strong><b>GRID</b></span>
+      </button>
+      <nav id="nav"></nav>
+      <button class="profile-mini" data-view="profile">
+        <span class="avatar">AR</span>
+        <span><strong>Ananya Rao</strong><small>Community member</small></span>
+      </button>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <button class="mobile-brand" data-view="home"><span class="brand-mark small"><span>SG</span></span><strong>SAATHI</strong><b>GRID</b></button>
+        <div class="top-actions">
+          <button class="icon-btn" id="networkStatus" title="Connection status">● <span>Online</span></button>
+          <button class="icon-btn" id="notificationBtn" title="Notifications">◷<span class="notification-dot"></span></button>
+        </div>
+      </header>
+
+      <section id="view" class="view" aria-live="polite"></section>
+    </main>
+
+    <button class="emergency-fab" data-view="emergency"><span>!</span><b>Emergency</b></button>
+
+    <nav class="bottom-nav" id="bottomNav" aria-label="Mobile navigation"></nav>
+  </div>
+
+  <div id="toast" class="toast" role="status"></div>
+  <div id="modalRoot"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js'));
+  </script>
+</body>
+</html>
